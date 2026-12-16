@@ -1,0 +1,20 @@
+[project]
+name = "pacman"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Kenny", email = "kbrun@c2r5p9.42nice.fr" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.14.4",
+    "pygame>=2.6.1",
+]
+
+[project.scripts]
+pacman = "pacman:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
