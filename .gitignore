@@ -1,3 +1,7 @@
+# Ours
+mazegenerator-00001.*
+mazegenerator-00001/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
